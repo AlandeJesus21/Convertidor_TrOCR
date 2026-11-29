@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Convertidor TrOCR</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header>
+            <h1>Convertidor TrOCR</h1>
+            <p>Reconocimiento de escritura manuscrita en español</p>
+        </header>
+
+        <div class="columnas">
+            <section class="panel">
+
+                <h2>Seleccionar imagen</h2>
+
+                <label for="imagen" class="zona-carga">
+                    <span>＋</span>
+                    <p>Selecciona una imagen desde tu dispositivo</p>
+                    <small>PNG, JPG, JPEG o WEBP</small>
+                </label>
+
+                <input type="file" id="imagen" accept="image/png,image/jpeg,image/webp">
+
+                <div id="vista-previa" class="vista-previa">
+                    <img id="preview" alt="Imagen seleccionada">
+                </div>
+
+                <button id="btn-reconocer" disabled>
+                    Reconocer escritura
+                </button>
+
+            </section>
+
+            <section class="panel resultado-panel">
+
+                <h2>Texto reconocido</h2>
+
+                <textarea id="resultado" placeholder="El texto reconocido aparecerá aquí..." readonly></textarea>
+
+                <p id="estado" aria-live="polite"></p>
+
+            </section>
+        </div>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/aplicacion.js') }}"></script>
+
+</body>
+</html>
