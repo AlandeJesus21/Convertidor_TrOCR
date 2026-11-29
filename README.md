@@ -29,13 +29,6 @@ En cada paso de generación, el decodificador predice el siguiente token usando 
 
 ## Instalación y descarga
 
-Abre PowerShell en la carpeta del proyecto y, de ser posible, crea un entorno virtual:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
 Instala las dependencias:
 
 ```powershell
